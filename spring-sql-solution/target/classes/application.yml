@@ -1,0 +1,16 @@
+app:
+  participant:
+    name: "John Doe"
+    regNo: "REG12347"
+    email: "john@example.com"
+
+  endpoints:
+    generate: "https://bfhldevapigw.healthrx.co.in/hiring/generateWebhook/JAVA"
+
+auth:
+  preferBearer: false
+
+logging:
+  level:
+    root: INFO
+    com.example.sqlapp: INFO
